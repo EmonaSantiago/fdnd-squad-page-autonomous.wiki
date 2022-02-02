@@ -11,3 +11,4 @@ Na het lesje over Grids en lay-out ben ik erachter gekomen dat het ontwerpfase n
 
 ![](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/blob/main/wiki_images/Schermafbeelding%202022-02-02%20om%2011.58.22.png)
 
+verder gegaan op de [Bouw fase](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/wiki/Bouwen)
