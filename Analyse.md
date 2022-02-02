@@ -1,1 +1,2 @@
-bhnjm
+### Analyseren van de opdracht
+Om de opdracht te beginnen is het belangrijk dat je de opdracht eerst goed begrijpt. Dat gebeurt in de analyse fase. De opdracht is het maken van een squad page van FDND studenten voor de nieuwe FDND opleiding. Het doel is ook wel een introductie geven van "Wie zijn wij?". Na het analyseren kwamen er meteen ideeën naar boven. Hoe zouden wij onze nieuwe klas kunnen introduceren? De opleiding werd geïntroduceerd als een chillen opleiding. Dus daarom kwam ik met de "chille bank" idee.  Daaruit is het verder gegaan [Ontwerp fase](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/wiki/Ontwerp)
