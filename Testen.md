@@ -1,0 +1,1 @@
+De website deed eerst vreemd toen we het voor de eerste keer op github pages hadden geplaatst. Hij liet toen de readme zien in plaats van de overzichts website. Daarna hadden we het nog een keer getest en toen had Boudewijn dat probleem opgelost. Dus toen deed de website het wel.
