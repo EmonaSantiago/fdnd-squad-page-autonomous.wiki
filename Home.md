@@ -5,7 +5,7 @@ Welcome to the fdnd-squad-page-autonomous wiki!
 * 👀 [Analyse](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/wiki/Analyse)
 * 🔨 [Bouwen](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/wiki/Bouwen)
 ## Navigeer door deze Repository heen.
-* 💻 [Code]()
-* ❌ [Issues]()
-* 🧾 [Github Projects]()
+* 💻 [Code](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous)
+* ❌ [Issues](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/issues)
+* 🧾 [Github Projects](https://github.com/EmonaSantiago/fdnd-squad-page-autonomous/projects?type=beta)
 
